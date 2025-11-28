@@ -1,0 +1,3 @@
+public enum PieceType {
+    KING, GENERAL, GIRAFFE, VIZIER, KNIGHT, BISHOP, ROOK, WAR_MACHINE, PAWN
+}
